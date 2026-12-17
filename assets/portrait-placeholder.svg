@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 920" role="img" aria-labelledby="title desc">
+  <title id="title">Portrait placeholder</title>
+  <desc id="desc">Replace this file with your own transparent portrait.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#697173"/><stop offset="1" stop-color="#242a2b"/></linearGradient>
+  </defs>
+  <circle cx="340" cy="264" r="140" fill="url(#g)"/>
+  <path d="M89 920c9-260 96-408 251-408s242 148 251 408z" fill="url(#g)"/>
+  <path d="M283 492h114l-18 140h-78z" fill="#3a4142"/>
+  <text x="340" y="790" fill="#fff" font-family="Arial,sans-serif" font-size="22" text-anchor="middle" letter-spacing="3">YOUR PHOTO</text>
+</svg>

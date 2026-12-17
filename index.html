@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Syed Harriz Yusuff">
+  <title>Syed Harriz Yusuff</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Back to home">
+      <span class="brand-mark">SH</span>
+      <span>HARRIZ</span>
+    </a>
+
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#about">About</a>
+      <a href="portfolios.html">Portfolios</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch colour theme" aria-pressed="false">
+        <span aria-hidden="true">◐</span>
+      </button>
+      <a class="hire-button" href="#contact">Hire me <span aria-hidden="true">↘</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-label="Introduction">
+      <p class="eyebrow">Portfolio · 2026</p>
+
+      <div class="name-track" aria-hidden="true">
+        <div class="name-loop">
+          <span>SYED HARRIZ YUSUFF</span>
+          <span>SYED HARRIZ YUSUFF</span>
+        </div>
+      </div>
+
+      <div class="portrait-wrap">
+        <img src="assets/portrait-placeholder.svg" alt="Portrait of Syed Harriz Yusuff" class="portrait">
+      </div>
+
+      <p class="side-note side-note-left">IT EXECUTIVE<br>MALAYSIA</p>
+      <p class="side-note side-note-right">SCROLL<br>TO EXPLORE</p>
+
+      <div class="hero-footer">
+        <p>Ideas, systems<br>and digital experiences.</p>
+        <a href="#about" aria-label="Explore portfolio">↓</a>
+      </div>
+    </section>
+
+    <section class="work-gallery" id="work">
+      <div class="work-heading">
+        <div>
+          <p class="section-index">01 / Selected Work</p>
+          <h2>Work Gallery<span aria-hidden="true">|</span></h2>
+          <p>A selection of systems, interfaces and digital experiences.</p>
+        </div>
+        <a class="view-projects" href="#project-gallery">View all projects <span aria-hidden="true">↗</span></a>
+      </div>
+
+      <div class="project-gallery" id="project-gallery">
+        <button class="gallery-arrow gallery-prev" type="button" aria-label="Previous project">←</button>
+
+        <div class="project-viewport">
+          <article class="project-slide active" data-project="1">
+            <div class="project-visual visual-one" aria-label="Project interface preview">
+              <div class="mock-screen mock-small"><span>Dashboard</span><i></i><i></i><i></i></div>
+              <div class="mock-screen mock-main"><strong>Asset Monitoring</strong><b>82%</b><i></i><i></i><i></i></div>
+              <div class="mock-screen mock-side"><span>Live status</span><em>Online</em><i></i><i></i></div>
+            </div>
+            <div class="project-copy">
+              <p class="project-number">Project 01</p>
+              <h3>Smart Asset Monitoring System</h3>
+              <p>A central dashboard concept for tracking equipment, activity and real-time operational status.</p>
+              <ul><li>UI / UX</li><li>Dashboard</li><li>System Design</li></ul>
+              <a href="#contact">View project <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-slide" data-project="2">
+            <div class="project-visual visual-two" aria-label="Example project interface preview">
+              <div class="mock-screen mock-small"><span>Tasks</span><i></i><i></i><i></i></div>
+              <div class="mock-screen mock-main"><strong>Team Workspace</strong><b>24</b><i></i><i></i><i></i></div>
+              <div class="mock-screen mock-side"><span>This week</span><em>On track</em><i></i><i></i></div>
+            </div>
+            <div class="project-copy">
+              <p class="project-number">Project 02 · Example</p>
+              <h3>Smart Task Dashboard</h3>
+              <p>A sample productivity platform that organises team tasks, deadlines and progress in one clear workspace.</p>
+              <ul><li>Web App</li><li>Productivity</li><li>Prototype</li></ul>
+              <a href="#contact">View project <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-slide" data-project="3">
+            <div class="project-visual visual-three" aria-label="Project interface preview">
+              <div class="mock-screen mock-small"><span>Documents</span><i></i><i></i><i></i></div>
+              <div class="mock-screen mock-main"><strong>Document Hub</strong><b>148</b><i></i><i></i><i></i></div>
+              <div class="mock-screen mock-side"><span>Approval</span><em>Ready</em><i></i><i></i></div>
+            </div>
+            <div class="project-copy">
+              <p class="project-number">Project 03</p>
+              <h3>Document Tracking System</h3>
+              <p>A clean interface concept for managing files, ownership, approvals and document history.</p>
+              <ul><li>Management</li><li>Workflow</li><li>Interface</li></ul>
+              <a href="#contact">View project <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+
+        <button class="gallery-arrow gallery-next" type="button" aria-label="Next project">→</button>
+      </div>
+
+      <div class="gallery-dots" role="tablist" aria-label="Choose project">
+        <button class="active" type="button" data-go="0" aria-label="Project 1" aria-selected="true"></button>
+        <button type="button" data-go="1" aria-label="Project 2" aria-selected="false"></button>
+        <button type="button" data-go="2" aria-label="Project 3" aria-selected="false"></button>
+      </div>
+    </section>
+
+    <section class="skills-section" id="skills">
+      <div class="skills-intro">
+        <p class="section-index">02 / Skills</p>
+        <h2>Skills That I Have<span aria-hidden="true">|</span></h2>
+        <p class="skills-lead">A practical mix of web development, IT systems and visual problem-solving skills used to turn ideas into reliable digital solutions.</p>
+
+        <div class="tool-grid" aria-label="Tools and technologies">
+          <span title="HTML5">HTML</span>
+          <span title="CSS3">CSS</span>
+          <span title="JavaScript">JS</span>
+          <span title="PHP">PHP</span>
+          <span title="MySQL">SQL</span>
+          <span title="Git">GIT</span>
+          <span title="Figma">FIG</span>
+          <span title="Windows">WIN</span>
+          <span title="Networking">NET</span>
+          <span title="AutoCAD">CAD</span>
+          <span title="Microsoft 365">365</span>
+          <span title="Technical Support">IT</span>
+        </div>
+      </div>
+
+      <div class="skill-cards">
+        <article class="skill-card">
+          <div class="skill-card-top"><span>01</span><small>Development</small></div>
+          <div class="skill-symbol" aria-hidden="true">&lt;/&gt;</div>
+          <h3>Web Development</h3>
+          <p>Building responsive, clean and accessible websites that work smoothly across devices.</p>
+          <ul>
+            <li>Responsive interface development</li>
+            <li>HTML, CSS and JavaScript</li>
+            <li>PHP and MySQL fundamentals</li>
+            <li>UI implementation and testing</li>
+          </ul>
+          <div class="skill-tags"><span>Frontend</span><span>Web</span><span>UI</span></div>
+        </article>
+
+        <article class="skill-card">
+          <div class="skill-card-top"><span>02</span><small>Technology</small></div>
+          <div class="skill-symbol" aria-hidden="true">⌘</div>
+          <h3>IT Systems &amp; Support</h3>
+          <p>Supporting users, devices and day-to-day systems with a practical troubleshooting approach.</p>
+          <ul>
+            <li>Hardware and software support</li>
+            <li>Network troubleshooting</li>
+            <li>Microsoft 365 administration</li>
+            <li>Technical documentation</li>
+          </ul>
+          <div class="skill-tags"><span>Support</span><span>Systems</span><span>Network</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <p class="section-index">03 / About Me</p>
+      <h2>Problem Solver. Digital Generalist.<span aria-hidden="true">|</span></h2>
+
+      <div class="about-layout">
+        <div class="about-profile">
+          <img src="assets/portrait-placeholder.svg" alt="Portrait of Syed Harriz Yusuff">
+          <div>
+            <h3>Syed Harriz Yusuff <span aria-label="Verified">●</span></h3>
+            <p>IT Executive · Malaysia</p>
+          </div>
+        </div>
+
+        <div class="about-stats" aria-label="Professional highlights">
+          <div><strong>IT</strong><span>Technology<br>focused</span></div>
+          <div><strong>∞</strong><span>Always<br>learning</span></div>
+          <div><strong>100%</strong><span>Problem<br>solving</span></div>
+        </div>
+
+        <div class="about-copy">
+          <p>I am an IT Executive with a practical interest in technology, web development and digital problem-solving. I enjoy turning complex requirements into clear, useful solutions that people can rely on.</p>
+          <p>My work combines technical support, system thinking and attention to detail. Whether I am troubleshooting an issue, organising a workflow or building an interface, I focus on solutions that are simple, efficient and maintainable.</p>
+          <a href="#contact">Download résumé <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+
+      <div class="about-values">
+        <div><span aria-hidden="true">✦</span><p><strong>Building</strong><small>Useful solutions</small></p></div>
+        <div><span aria-hidden="true">⌁</span><p><strong>Exploring</strong><small>New technology</small></p></div>
+        <div><span aria-hidden="true">◎</span><p><strong>Learning</strong><small>Every day</small></p></div>
+      </div>
+
+      <div class="about-orbit" aria-hidden="true">
+        <span>Problem Solver</span>
+      </div>
+    </section>
+
+    <section class="portfolio-section" id="portfolios">
+      <div class="portfolio-heading">
+        <div>
+          <p class="section-index">04 / Portfolios</p>
+          <h2>Technical Projects<span aria-hidden="true">|</span></h2>
+          <p>A growing collection of systems, interfaces and practical experiments.</p>
+        </div>
+        <p class="project-count">06 Projects<br><span>2025 — 2026</span></p>
+      </div>
+
+      <div class="technical-projects">
+        <article class="technical-project">
+          <span class="technical-index">01</span>
+          <div class="technical-info">
+            <h3>Smart Asset Monitoring Dashboard</h3>
+            <p>A web dashboard concept for monitoring equipment status, activity and operational data.</p>
+            <div class="technology-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Dashboard</span></div>
+          </div>
+          <a href="#work" aria-label="View Smart Asset Monitoring Dashboard">↗</a>
+        </article>
+
+        <article class="technical-project">
+          <span class="technical-index">02</span>
+          <div class="technical-info">
+            <h3>IT Helpdesk Ticketing System</h3>
+            <p>A simple platform for logging support requests, assigning tasks and tracking issue resolution.</p>
+            <div class="technology-list"><span>PHP</span><span>MySQL</span><span>Support</span><span>Workflow</span></div>
+          </div>
+          <a href="#work" aria-label="View IT Helpdesk Ticketing System">↗</a>
+        </article>
+
+        <article class="technical-project">
+          <span class="technical-index">03</span>
+          <div class="technical-info">
+            <h3>Document Tracking Portal</h3>
+            <p>A document management interface for ownership, approvals, status updates and file history.</p>
+            <div class="technology-list"><span>Web App</span><span>Database</span><span>UI / UX</span><span>Management</span></div>
+          </div>
+          <a href="#work" aria-label="View Document Tracking Portal">↗</a>
+        </article>
+
+        <article class="technical-project">
+          <span class="technical-index">04</span>
+          <div class="technical-info">
+            <h3>Network Inventory Manager</h3>
+            <p>An organised inventory for recording devices, IP information, locations and maintenance history.</p>
+            <div class="technology-list"><span>Networking</span><span>Inventory</span><span>SQL</span><span>IT Ops</span></div>
+          </div>
+          <a href="#work" aria-label="View Network Inventory Manager">↗</a>
+        </article>
+
+        <article class="technical-project">
+          <span class="technical-index">05</span>
+          <div class="technical-info">
+            <h3>Smart Task Dashboard</h3>
+            <p>A sample productivity workspace that organises tasks, deadlines and team progress.</p>
+            <div class="technology-list"><span>Prototype</span><span>Productivity</span><span>Frontend</span><span>Responsive</span></div>
+          </div>
+          <a href="#work" aria-label="View Smart Task Dashboard">↗</a>
+        </article>
+
+        <article class="technical-project">
+          <span class="technical-index">06</span>
+          <div class="technical-info">
+            <h3>Personal Portfolio Website</h3>
+            <p>A responsive personal website designed to present skills, selected work and professional identity.</p>
+            <div class="technology-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Responsive</span></div>
+          </div>
+          <a href="#home" aria-label="View Personal Portfolio Website">↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-intro">
+        <p class="section-index">05 / Contact</p>
+        <h2>LET’S<br>WORK<br>TOGETHER</h2>
+        <h3>Looking for the next problem worth solving.</h3>
+        <p>I’m open to practical collaborations, new opportunities and digital projects where thoughtful technology can make a difference.</p>
+        <a class="resume-button" href="#about">Download résumé <span aria-hidden="true">↓</span></a>
+      </div>
+
+      <div class="contact-panel">
+        <div class="contact-methods">
+          <a href="mailto:hello@example.com"><span aria-hidden="true">✉</span><p><small>Email</small><strong>hello@example.com</strong></p><b>↗</b></a>
+          <a href="tel:+60000000000"><span aria-hidden="true">⌕</span><p><small>Phone</small><strong>+60 00-000 0000</strong></p><b>↗</b></a>
+          <div><span aria-hidden="true">⌖</span><p><small>Location</small><strong>Malaysia</strong></p></div>
+          <a href="#" aria-label="LinkedIn profile"><span aria-hidden="true">in</span><p><small>Social</small><strong>LinkedIn</strong></p><b>↗</b></a>
+        </div>
+
+        <button class="message-toggle" type="button" aria-expanded="false" aria-controls="contact-form">Send me a message <span aria-hidden="true">↗</span></button>
+
+        <form class="contact-form" id="contact-form" hidden>
+          <label>Name<input type="text" name="name" autocomplete="name" required></label>
+          <label>Email<input type="email" name="email" autocomplete="email" required></label>
+          <label>Subject<input type="text" name="subject" required></label>
+          <label>Message<textarea name="message" rows="4" required></textarea></label>
+          <button type="submit">Send message <span aria-hidden="true">↗</span></button>
+          <p class="form-status" role="status"></p>
+        </form>
+      </div>
+
+      <footer class="contact-footer">
+        <span>© 2026 Syed Harriz Yusuff</span>
+        <a href="#home">Back to top ↑</a>
+      </footer>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
